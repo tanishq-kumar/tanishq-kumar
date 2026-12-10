@@ -4,10 +4,7 @@
 >
 > Stated without proof; everything below rests on it. &nbsp;→ [tanishq.life](https://tanishq.life)
 
-Founding engineer at [Xyenta](https://xyenta.com), building [xflow](https://xflow.solutions), a process context platform.
-
 I work mostly below the UI: APIs and business logic, PostgreSQL, graph databases, parsers and compilers, and MCP tooling for AI agents.
 
 **[Voyager](https://github.com/tanishq-kumar/voyager)** · one Python query compiled to openCypher, SQL/PGQ, GQL and Apache AGE, with a Rust core verified on six databases.
 
-**[Ping →](https://x.com/tanishqlife)**
